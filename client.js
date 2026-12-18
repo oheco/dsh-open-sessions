@@ -204,11 +204,11 @@ window.__ModuleLoader__.load({
     }
 
     const CSS = `
-.oheco-os-host{flex:none;display:flex;flex-direction:column;min-height:0;max-height:min(38vh,320px)}
-.oheco-os{display:flex;flex-direction:column;min-height:0;margin:0 0 6px}
+.oheco-os-host{flex:none;display:flex;flex-direction:column;min-height:0;min-width:0;width:100%;max-width:100%;max-height:min(38vh,320px)}
+.oheco-os{display:flex;flex-direction:column;min-height:0;min-width:0;width:100%;max-width:100%;box-sizing:border-box;margin:0 0 6px}
 .oheco-os-header{flex:none;display:flex;align-items:center;gap:6px;height:28px;padding:0 8px;color:var(--dsw-alias-label-tertiary,var(--dsw-alias-label-secondary));font-size:12px;line-height:20px;user-select:none}
 .oheco-os-count{font-variant-numeric:tabular-nums}
-.oheco-os-list{list-style:none;margin:0;padding:0;min-height:0;overflow-y:auto;display:flex;flex-direction:column;gap:1px}
+.oheco-os-list{list-style:none;margin:0;padding:0;min-height:0;min-width:0;width:100%;box-sizing:border-box;overflow-x:hidden;overflow-y:auto;display:flex;flex-direction:column;gap:1px}
 .oheco-os-row{position:relative;flex:none;display:flex;align-items:center;height:32px;min-width:0;width:100%;box-sizing:border-box;border-radius:var(--dsw-radius-md,8px);color:var(--dsw-alias-label-primary)}
 .oheco-os-row:hover,.oheco-os-row[data-active]{background:var(--dsw-alias-interactive-bg-hover)}
 .oheco-os-open{flex:1;min-width:0;width:100%;box-sizing:border-box;height:100%;display:flex;align-items:center;margin:0;padding:0 36px 0 8px;border:none;border-radius:inherit;background:none;color:inherit;font:inherit;font-size:14px;line-height:20px;text-align:left;cursor:pointer}
